@@ -1,1 +1,0 @@
-Tervitused Kalaranda! on väike tarkvaraarendustiim, mis koosneb kahest Tartu Ülikoolis õppivast tudengist: Silver Sten Kruus ja Juhan Oskar Hennoste. Toodame innovatiivseid, minimalistlike ja puhtaid veebilahendusi, vastavalt iseenda soovidele.

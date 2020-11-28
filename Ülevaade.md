@@ -1,7 +1,10 @@
 ## Veebilehest
+Veebileht pakub ülekoormatud tudengitele teenust, kus nad saavad valida aine, kus neil on vaja vabandust, ning määrata olukorra tõsiduse. Seejärel veebileht genereerib neile automaatselt kohase vabanduse ning koostab meili vastava vabandusega. Samuti genereeritakse link, mis avab meili kasutaja meilitarkvaras, kust saab selle kiiresti ja mugavalt õppejõule saata.
+
+Lehel on olemas igakülgseid vabadusi, nii tõsisemaid kui ka vähem tõsiseid. Samuti on kasutajatel võimalik soovitada uusi vabandusi, kasutades lehel olevat ankeeti.
 
 ## Tiimist
-Tervitused Kalaranda! on väike tarkvaraarendustiim, mis koosneb kahest Tartu Ülikoolis õppivast tudengist: Silver Sten Kruus ja Juhan Oskar Hennoste. Toodame innovatiivseid, minimalistlike ja puhtaid veebilahendusi, vastavalt iseenda soovidele.
+Tervitused Kalaranda! on väike tarkvaraarendustiim, mis koosneb kahest Tartu Ülikoolis õppivast tudengist: Silver Sten Kruus ja Juhan Oskar Hennoste. Toodame innovatiivseid, minimalistlike ja puhtaid veebilahendusi, vastavalt iseenda soovidele ja vajadustele.
 
 ## Tööjaotus
 Töö tiimis on jaotatud nii, et saaksime maksimaalselt ära kasutada oma vastavaid tugevusi. Silver on vastutav lõviosa HTML-i ja CSS-i eest ning Juhan Oskar on vastutav lõviosa JS-i eest.

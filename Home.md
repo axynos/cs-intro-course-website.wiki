@@ -4,7 +4,7 @@ Veebileht "Vabanduste Generaator" pakub ülekoormatud tudengitele teenust, kus n
 Lehel on olemas igakülgseid vabadusi, nii tõsisemaid kui ka vähem tõsiseid. Samuti on kasutajatel võimalik soovitada uusi vabandusi, kasutades lehel olevat ankeeti. Lisaks sellele on lehel positiivset tagasisidet meie (hetkel fiktiivsetelt) kasutajatelt ning ülevaade meie missioonist ja visioonist.
 
 ## Tiimist
-Tervitused Kalaranda! on väike tarkvaraarendustiim, mis koosneb kahest Tartu Ülikoolis õppivast tudengist: Silver Sten Kruus ja Juhan Oskar Hennoste. Toodame innovatiivseid, minimalistlike ja puhtaid veebilahendusi, vastavalt iseenda soovidele ja vajadustele.
+Tervitused Kalaranda! on väike tarkvaraarendustiim, mis koosneb kahest Tartu Ülikoolis õppivast tudengist: Silver Sten Kruus ja Juhan Oskar Hennoste. Mõlemal tiimiliikmel on varasem kogemus veebiarenduses; Juhan Oskaril rohkem JavaScripti poole pealt ning Silveril rohkem HTML-i ja CSS-i poole pealt. Toodame innovatiivseid, minimalistlike ja puhtaid veebilahendusi, vastavalt iseenda soovidele ja vajadustele.
 
 ## Tööjaotus
 Töö tiimis on jaotatud nii, et saaksime maksimaalselt ära kasutada oma vastavaid tugevusi. Silver on vastutav lõviosa HTML-i ja CSS-i eest ning Juhan Oskar on vastutav lõviosa JS-i eest.

@@ -13,13 +13,14 @@ Täpsem tööjaotus on järgnev:
 #### Silver:
 * Kujunduse välja mõtlemine ja planeerimine – 5h
 * Lehtede va. vabanduste soovitamise leht _layout_ ja kujundus (HTML ja CSS) – 20h
+* Muud väiksemad ülesanded (koodi eri versioonide integreerimine, W3C validaatori vigade parandamine, wiki koostamine) – 1h
 
 #### Juhan Oskar:
 * Vabanduste genereerimine ning nende lehel kuvamine (JS + integratsioon HTML-i ja CSS-ga) – 10h
-* Leht ankeediga vabanduste soovitamiseks ülejäänud lehtede _layouti_ ja kujunduse baasil (HTML ja CSS) – 2h
+* Leht ankeediga vabanduste soovitamiseks ülejäänud lehtede _layouti_ ja kujunduse baasil (HTML ja CSS) – 3h
 * Ankeetide integreerimine Google Formsiga (JS + integratsioon HTML ja CSS) – 5h
-* Muud väiksemad ülesanded (koodi eri versioonide integreerimine, W3C validaatori vigade parandamine, wiki koostamine) – 3h
-* Vabanduste välja mõtlemine ja valmis kirjutamine – 5h
+* Vabanduste välja mõtlemine ja kirjutamine – 5h
+* Muud väiksemad ülesanded (koodi eri versioonide integreerimine, W3C validaatori vigade parandamine, wiki koostamine) – 2h
 
 #### Koos:
-* Lehtede sisu välja mõtlemine ja planeerimine – 5h
+* Lehtede sisu välja mõtlemine ja planeerimine – 4h

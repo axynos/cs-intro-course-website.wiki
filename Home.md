@@ -16,10 +16,10 @@ Täpsem tööjaotus on järgnev:
 * Muud väiksemad ülesanded (koodi eri versioonide integreerimine, W3C validaatori vigade parandamine, wiki koostamine) – 1h
 
 #### Juhan Oskar:
-* Vabanduste genereerimine ning nende lehel kuvamine (JS + integratsioon HTML-i ja CSS-ga) – 10h
+* Vabanduste genereerimine ning nende lehel kuvamine (JS + integratsioon HTML-i ja CSS-ga) – 11h
 * Leht ankeediga vabanduste soovitamiseks ülejäänud lehtede _layouti_ ja kujunduse baasil (HTML ja CSS) – 3h
 * Ankeetide integreerimine Google Formsiga (JS + integratsioon HTML ja CSS) – 5h
-* Vabanduste välja mõtlemine ja kirjutamine – 5h
+* Vabanduste välja mõtlemine ja kirjutamine – 4h
 * Muud väiksemad ülesanded (koodi eri versioonide integreerimine, W3C validaatori vigade parandamine, wiki koostamine) – 2h
 
 #### Koos:

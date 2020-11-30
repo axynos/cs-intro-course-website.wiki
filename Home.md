@@ -13,12 +13,13 @@ Täpsem tööjaotus on järgnev:
 #### Silver:
 * Kujunduse välja mõtlemine ja planeerimine – 5h
 * Kõikide lehtede va. vabanduste soovitamise leht _layout_ ja kujundus (HTML ja CSS) – 20h
+* Vabanduste välja mõtlemine – 2h
 
 #### Juhan Oskar:
-* Vabanduste genereerimine ning nende lehel kuvamine (JS + integratsioon HTML-i ja CSS-ga) – 15h
+* Vabanduste genereerimine ning nende lehel kuvamine (JS + integratsioon HTML-i ja CSS-ga) – 12h
 * Leht ankeediga vabanduste soovitamiseks ning selle integratsioon Google Formsiga (JS + HTML ja CSS) – 5h
 * Muud väiksemad ülesanded (koodi eri versioonide integreerimine, W3C validaatori vigade parandamine, wiki koostamine) – 5h
+* Vabanduste välja mõtlemine – 5h
 
 #### Koos:
-* Vabanduste välja mõtlemine – 2x5h
 * Meist vahelehe sisu – 5h

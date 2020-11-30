@@ -22,4 +22,4 @@ Täpsem tööjaotus on järgnev:
 * Vabanduste välja mõtlemine – 5h
 
 #### Koos:
-* Meist vahelehe sisu – 5h
+* Lehtede sisu – 5h

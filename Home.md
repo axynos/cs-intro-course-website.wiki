@@ -22,4 +22,4 @@ Täpsem tööjaotus on järgnev:
 * Vabanduste välja mõtlemine – 5h
 
 #### Koos:
-* Lehtede sisu – 5h
+* Lehtede sisu välja mõtlemine ja planeerimine – 5h
